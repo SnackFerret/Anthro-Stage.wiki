@@ -1,1 +1,1 @@
-If you would like to have your Anthro Stage project listed here please leave a comment at [https://github.com/SnackFerret/Anthro-Stage/discussions/2](https://github.com/SnackFerret/Anthro-Stage/discussions/2)
+If you have built your own Anthro Stage and would like to have your Anthro Stage project listed here please leave a comment at [https://github.com/SnackFerret/Anthro-Stage/discussions/2](https://github.com/SnackFerret/Anthro-Stage/discussions/2)
